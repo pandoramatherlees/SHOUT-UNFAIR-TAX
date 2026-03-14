@@ -20,21 +20,21 @@ const otherActions = [
     num: '01',
     title: 'Write to your MP',
     text: 'A personalised letter to your constituency MP carries far more weight than a form email. We provide a template and guidance on how to make your submission as effective as possible.',
-    link: 'Download template →',
+    link: 'Download template',
     href: '#',
   },
   {
     num: '02',
     title: 'Respond to the consultation',
     text: 'The 2026 public consultation is a formal government process. Individual submissions from affected homeowners are particularly valuable. We provide a briefing to help you respond.',
-    link: 'Consultation briefing →',
+    link: 'Consultation briefing',
     href: '#',
   },
   {
     num: '03',
     title: 'Share this campaign',
     text: 'Many homeowners who will be affected are not yet aware of the HVCTS or the timeline. Sharing this site with neighbours, community groups and professional networks broadens our reach.',
-    link: 'Copy campaign link →',
+    link: 'Copy campaign link',
     href: '#',
     onClick: true,
   },
@@ -42,7 +42,7 @@ const otherActions = [
     num: '04',
     title: 'Follow the legislation',
     text: 'The Finance Bill progressing through Parliament will contain the detailed HVCTS provisions. We track committee stages, amendments, and debates and publish briefings as events develop.',
-    link: 'Legislative tracker →',
+    link: 'Legislative tracker',
     href: '#',
   },
 ]
@@ -72,7 +72,7 @@ export default function TakeAction() {
               powerful contributions to the consultation process.
             </p>
             <p className="email-link">
-              📧 <a href="mailto:info@shoutunfairtax.uk">info@shoutunfairtax.uk</a>
+              <a href="mailto:info@shoutunfairtax.uk">info@shoutunfairtax.uk</a>
             </p>
           </div>
           <div className="take-action-ctas">
@@ -84,7 +84,9 @@ export default function TakeAction() {
         {/* Volunteer + Donate */}
         <div className="action-panels">
           <div className="action-panel">
-            <div className="action-panel-icon">🙋</div>
+            <div className="action-panel-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
             <h4>Volunteer with SHOUT</h4>
             <p>
               We are actively looking for volunteers to help grow this campaign. Whether you can give
@@ -101,7 +103,9 @@ export default function TakeAction() {
             </a>
           </div>
           <div className="action-panel">
-            <div className="action-panel-icon">💷</div>
+            <div className="action-panel-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
             <h4>Support the campaign financially</h4>
             <p>
               Running an effective campaign takes resources. Your donation helps us maintain this website,

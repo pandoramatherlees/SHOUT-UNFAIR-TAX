@@ -104,7 +104,7 @@ export default function Petition() {
           </div>
         ) : (
           <div className="success-msg">
-            ✓ Thank you — your name has been added. Please share this campaign with others who may be affected.
+            Thank you — your name has been added. Please share this campaign with others who may be affected.
             <div className="success-share">
               <button onClick={shareTwitter} className="btn-secondary" style={{ fontSize: '0.82rem', padding: '0.6rem 1.2rem' }}>Share on X / Twitter</button>
               <button onClick={shareFacebook} className="btn-secondary" style={{ fontSize: '0.82rem', padding: '0.6rem 1.2rem' }}>Share on Facebook</button>

@@ -1,12 +1,12 @@
-import Nav from '@/components/Nav'
-import Hero from '@/components/Hero'
-import WhatIsIt from '@/components/WhatIsIt'
-import Concerns from '@/components/Concerns'
-import WhoIsAffected from '@/components/WhoIsAffected'
-import Timeline from '@/components/Timeline'
-import Petition from '@/components/Petition'
-import TakeAction from '@/components/TakeAction'
-import Footer from '@/components/Footer'
+import Nav from '@/components/nav'
+import Hero from '@/components/hero'
+import WhatIsIt from '@/components/what-is-it'
+import Concerns from '@/components/concerns'
+import WhoIsAffected from '@/components/who-is-affected'
+import Timeline from '@/components/timeline'
+import Petition from '@/components/petition'
+import TakeAction from '@/components/take-action'
+import Footer from '@/components/footer'
 
 export default function Home() {
   return (
